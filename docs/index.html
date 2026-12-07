@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Penthouse — Blender archviz by Jaineil Rana</title>
+<meta name="description" content="A realistic two-level luxury penthouse modelled in Blender Cycles: travertine, Calacatta marble, walnut, white oak and a dusk skyline.">
+<style>
+  :root { --bg:#0f0e0c; --ink:#ece6da; --mute:#a39b8c; --line:#2a2722; --brass:#c49a5a; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 Georgia, "Times New Roman", serif; }
+  a { color:var(--brass); }
+  header { position:relative; min-height:78vh; display:flex; align-items:flex-end; }
+  header img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  header::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(15,14,12,.05) 35%, rgba(15,14,12,.92)); }
+  .hero { position:relative; z-index:1; padding:0 6vw 7vh; max-width:1100px; }
+  .eyebrow { font:600 12px/1 system-ui, sans-serif; letter-spacing:.28em; text-transform:uppercase; color:var(--brass); }
+  h1 { font-weight:400; font-size:clamp(40px, 7vw, 92px); line-height:1; margin:.25em 0 .2em; letter-spacing:-.01em; }
+  .lede { max-width:46ch; color:#d8d0c2; margin:0; }
+  main { max-width:1180px; margin:0 auto; padding:9vh 6vw 6vh; }
+  h2 { font-weight:400; font-size:clamp(26px, 3.2vw, 38px); margin:0 0 .6em; }
+  section { margin-bottom:11vh; }
+  .shots { display:grid; gap:5vh; }
+  figure { margin:0; }
+  figure img { width:100%; display:block; aspect-ratio:3840/1634; object-fit:cover; background:#1a1815; }
+  figcaption { display:flex; gap:1.2em; align-items:baseline; padding-top:.9em; border-top:1px solid var(--line); margin-top:.9em; }
+  figcaption b { font:600 12px/1 system-ui, sans-serif; letter-spacing:.2em; color:var(--brass); white-space:nowrap; }
+  figcaption span { color:var(--mute); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0 4vw; }
+  dl { margin:0; }
+  dt { font:600 12px/1 system-ui, sans-serif; letter-spacing:.2em; text-transform:uppercase; color:var(--brass); padding-top:1.4em; border-top:1px solid var(--line); margin-top:1.4em; }
+  dd { margin:.6em 0 0; color:#cfc7b9; }
+  .note { color:var(--mute); font-size:15px; max-width:70ch; }
+  .btn { display:inline-block; margin:1.2em 1em 0 0; padding:.85em 1.5em; border:1px solid var(--brass); color:var(--ink); text-decoration:none; font:600 13px/1 system-ui, sans-serif; letter-spacing:.14em; text-transform:uppercase; }
+  .btn:hover, .btn:focus-visible { background:var(--brass); color:#14110c; }
+  footer { border-top:1px solid var(--line); padding:5vh 6vw 8vh; color:var(--mute); font-size:15px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="renders/f270.png" alt="Double-height living room facing a dusk skyline through floor-to-ceiling glazing">
+  <div class="hero">
+    <div class="eyebrow">Blender 5.3 · Cycles · Architectural visualization</div>
+    <h1>Skyline Penthouse</h1>
+    <p class="lede">A two-level residence at the top of a 220-metre tower, modelled for believable construction and filmed the way a real-estate crew would film it.</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Four shots, ten seconds</h2>
+    <div class="shots">
+      <figure><img src="renders/f030.png" alt="Exterior view of the penthouse on top of its tower with the city behind" loading="lazy">
+        <figcaption><b>01 · 0–2 s</b><span>Establishing shot. 30 mm, slow drift toward the tower.</span></figcaption></figure>
+      <figure><img src="renders/f105.png" alt="Living room with sectional sofa, travertine fireplace wall and floating stair" loading="lazy">
+        <figcaption><b>02 · 2–5 s</b><span>Slow dolly into the living room. 22 mm at eye height.</span></figcaption></figure>
+      <figure><img src="renders/f195.png" alt="Walnut dining table with brass pendant, marble kitchen island beyond" loading="lazy">
+        <figcaption><b>03 · 5–8 s</b><span>Slider move revealing the dining table and Calacatta island. 28 mm.</span></figcaption></figure>
+      <figure><img src="renders/f270.png" alt="Wide view across the living room to the sunset skyline" loading="lazy">
+        <figcaption><b>04 · 8–10 s</b><span>Wide hero shot facing the skyline. 18 mm.</span></figcaption></figure>
+    </div>
+    <p class="note">These are low-sample draft previews. Final frames are rendered from the .blend at 3840 × 1634 with 384 samples.</p>
+  </section>
+  <section>
+    <h2>Materials and construction</h2>
+    <div class="grid">
+      <dl><dt>Structure</dt><dd>30 × 18 m plate, concrete slabs, round columns, a 6.9 m double-height living room and a loft level reached by a steel-and-oak floating stair.</dd></dl>
+      <dl><dt>Envelope</dt><dd>Low-iron glass on three sides with satin black steel mullions, a wrap-around travertine terrace and frameless glass balustrades.</dd></dl>
+      <dl><dt>Stone</dt><dd>Calacatta marble waterfall island and bath, travertine fireplace wall, coffee table and terrace paving.</dd></dl>
+      <dl><dt>Timber</dt><dd>White oak plank flooring, walnut wall panelling, kitchen fronts and dining table.</dd></dl>
+      <dl><dt>Lighting</dt><dd>Concealed warm coves, recessed downlights, pendants, lamps and a low evening sun. Nothing coloured, nothing neon.</dd></dl>
+      <dl><dt>City</dt><dd>About nine thousand procedural buildings, a river, moving street traffic and thin evening cloud.</dd></dl>
+    </div>
+  </section>
+  <section>
+    <h2>Open it yourself</h2>
+    <p class="note">The repository holds the .blend and the Python scripts that generate the whole scene from an empty file.</p>
+    <a class="btn" href="https://github.com/JaiGod/skyline-penthouse">View on GitHub</a>
+    <a class="btn" href="https://github.com/JaiGod/skyline-penthouse/raw/main/Skyline%20Penthouse.blend">Download .blend</a>
+  </section>
+</main>
+<footer>Modelled by Jaineil Rana · JaKing Studios</footer>
+</body>
+</html>
